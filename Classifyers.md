@@ -1,0 +1,1 @@
+The page is supposed to contain details of automatic classifier implementation as well as more generalized user guide.
