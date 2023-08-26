@@ -5,6 +5,6 @@ The wiki itself is supposed to contain basic information about the application f
 List of currently available pages [WIP];
 
 1. [Basic functionalities](https://github.com/silkskier/glspeaks/wiki/Basic-functionalities)
-2. [Available periodograms]()
+2. [Available periodograms](https://github.com/silkskier/glspeaks/wiki/Periodograms)
 3. [Automatic variable stars classification]()
 4. [GPU acceleration]()
