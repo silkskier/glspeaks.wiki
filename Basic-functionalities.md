@@ -1,4 +1,4 @@
-The page is supposed to contain all basic application functionalities with their descriptions [WIP]. A list of existing and planned features includes:
+This page is supposed to contain all basic application functionalities with their descriptions [WIP]. A list of existing and planned features includes:
 
 1. Generation of frequency spectra
 2. Location of peaks in the created periodograms
