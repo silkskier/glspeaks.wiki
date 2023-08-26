@@ -1,0 +1,10 @@
+Welcome to the glspeaks wiki!
+
+The wiki itself is supposed to contain basic information about the application functionalities as well as underlying libraries and algorithms.
+
+List of currently available pages [WIP];
+
+1. [Basic functionalities]()
+2. [Available periodograms]()
+3. [Automatic variable stars classification]()
+4. [GPU acceleration]()
