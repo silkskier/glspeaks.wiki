@@ -2,7 +2,7 @@ This page is supposed to contain all basic application functionalities with thei
 
 1. Generation of frequency spectra
 2. Location of peaks in the created periodograms
-3. Photometry serialization and deserialization
+3. Photometry serialization and deserialization [WIP]
 4. Batch processing of photometric data
 5. Automatic plot generation for resulting light curves [WIP]
 6. Automatic variable star classification [WIP]
